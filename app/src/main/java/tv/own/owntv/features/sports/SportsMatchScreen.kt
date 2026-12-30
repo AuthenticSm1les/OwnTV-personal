@@ -732,7 +732,7 @@ private fun ClosedNote(window: tv.own.owntv.core.sports.WatchWindow) {
     val locale = LocalConfiguration.current.locales[0]
     val text = when (window) {
         is tv.own.owntv.core.sports.WatchWindow.TooEarly ->
-            stringResource(R.string.sports_find_channels_from, (dayOf(window.opensAt, locale) ?: stringResource(R.string.content_epg_today)) + " " + timeText(window.opensAt))
+            stringResource(R.string.sports_find_channels_opens_at, (dayOf(window.opensAt, locale) ?: stringResource(R.string.content_epg_today)) + " " + timeText(window.opensAt))
         else -> stringResource(R.string.sports_find_channels_ended)
     }
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(12.mpx)) {
